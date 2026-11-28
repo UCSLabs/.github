@@ -1,7 +1,82 @@
+<div align="center">
+
 # UCS Labs
 
-UCS Labs, a part of UCS Care Group Limited.
+**Open-source desktop software, written from scratch in Rust.**<br>
+The software arm of [UCS Care Group](https://ucscaregroup.co.uk), United Kingdom.
 
-We build the group's software: open-source desktop apps such as [MailCraft](https://github.com/UCS-Care-Group/mailcraft) and [ProjectCraft](https://github.com/UCS-Care-Group/projectcraft), and the systems behind the group's care and medical-assistance services.
+[![Rust](https://img.shields.io/badge/built%20with-Rust-b7410e?logo=rust)](https://www.rust-lang.org)
+[![Licence](https://img.shields.io/badge/licence-MIT%20OR%20Apache--2.0-blue)](#how-we-work)
+[![Platforms](https://img.shields.io/badge/runs%20on-Windows%20·%20macOS%20·%20Linux%20·%20web-lightgrey)](#the-craft-apps)
 
-UCS Care Group: <https://ucscaregroup.co.uk> · hello@ucscaregroup.co.uk
+</div>
+
+---
+
+We build familiar tools people already know how to use, as clean-room, native apps: no Electron, no web view, no lock-in. Every app is GPU-rendered, also runs in a browser tab through WebAssembly, and treats every action as a command that scripts and AI agents can run too.
+
+Alongside them we build the systems behind the group's care and medical-assistance services.
+
+## The Craft apps
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<img src="https://raw.githubusercontent.com/UCSLabs/mailcraft/main/assets/app-icon/hicolor/128x128/apps/io.github.billsecond.mailcraft.png" width="48" alt="MailCraft icon">
+
+### [MailCraft](https://github.com/UCSLabs/mailcraft)
+
+Mail, calendar, contacts and tasks for Microsoft 365, Outlook.com and IMAP.
+
+[![Release](https://img.shields.io/github/v/release/UCSLabs/mailcraft?include_prereleases&sort=semver&label=)](https://github.com/UCSLabs/mailcraft/releases)
+[![Stars](https://img.shields.io/github/stars/UCSLabs/mailcraft?style=flat&label=★)](https://github.com/UCSLabs/mailcraft/stargazers)
+
+**Public beta** · [mailcraft.work](https://mailcraft.work)
+
+</td>
+<td width="33%" valign="top">
+
+### [MetricCraft](https://github.com/UCSLabs/metriccraft)
+
+Business-intelligence authoring: connect, shape, model data and build interactive reports. DAX results checked against Power BI Desktop.
+
+[![Stars](https://img.shields.io/github/stars/UCSLabs/metriccraft?style=flat&label=★)](https://github.com/UCSLabs/metriccraft/stargazers)
+
+**Pre-alpha** · build from source
+
+</td>
+<td width="33%" valign="top">
+
+### [ProjectCraft](https://github.com/UCSLabs/projectcraft)
+
+Project scheduling: task sheet, Gantt Chart, links, working calendars and the critical path.
+
+[![Stars](https://img.shields.io/github/stars/UCSLabs/projectcraft?style=flat&label=★)](https://github.com/UCSLabs/projectcraft/stargazers)
+
+**Pre-alpha** · build from source
+
+</td>
+</tr>
+</table>
+
+All three follow the architecture of the [ArtCraft](https://github.com/storytold) family of Craft apps: layered crates, an "everything is a command" engine, an egui front end with shared design tokens, a control channel and an MCP server.
+
+## How we work
+
+- **Clean-room.** Written from public behaviour and documentation, never from someone else's code.
+- **Open by default.** Apps are dual-licensed MIT OR Apache-2.0.
+- **Quality-managed.** We work to an ISO-aligned quality management system: specs, plans and decision records before code; CI and supply-chain checks on every change.
+- **Scriptable.** Anything you can click, a script or an AI agent can run.
+
+## Get involved
+
+Try a build, file an issue, or pick up a [good first issue](https://github.com/search?q=org%3AUCSLabs+label%3A%22good+first+issue%22+state%3Aopen&type=issues). MailCraft is [looking for testers](https://github.com/UCSLabs/mailcraft/issues/11).
+
+Found a security problem? Report it privately through the repository's **Security** tab, not in a public issue.
+
+---
+
+<div align="center">
+<sub>UCS Labs is part of UCS Care Group Limited · <a href="https://ucscaregroup.co.uk">ucscaregroup.co.uk</a> · <a href="mailto:hello@ucscaregroup.co.uk">hello@ucscaregroup.co.uk</a></sub>
+</div>
