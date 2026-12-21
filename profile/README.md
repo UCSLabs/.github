@@ -90,6 +90,26 @@ Project scheduling: task sheet, Gantt Chart, links, working calendars and the cr
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/UCSLabs/paramaxis/main/packaging/icon.svg" width="48" alt="Paramaxis icon">
+
+### [Paramaxis](https://github.com/UCSLabs/paramaxis)
+
+</div>
+
+Building information modelling (BIM): draw walls, doors, windows, floors and roofs in plan, then see them in 3D, sections, elevations and schedules.
+
+[![Release](https://img.shields.io/github/v/release/UCSLabs/paramaxis?include_prereleases&sort=semver&label=)](https://github.com/UCSLabs/paramaxis/releases)
+[![Stars](https://img.shields.io/github/stars/UCSLabs/paramaxis?style=flat&label=★)](https://github.com/UCSLabs/paramaxis/stargazers)
+
+**Early development**
+
+</td>
+</tr>
 </table>
 
 The three Craft apps follow the architecture of the [ArtCraft](https://github.com/storytold) family of Craft apps: layered crates, an "everything is a command" engine, an egui front end with shared design tokens, a control channel and an MCP server.
